@@ -1,25 +1,9 @@
 Welcome to the Moodle-module_DSpaceAssignmentsPublisher wiki!
 
-This plugin allows teachers to export students' tasks and publish them as new resources in a DSpace 
-
-digital repository.
-
-The teacher can choose a task created in their course and select tasks delivered by students for 
-
-publishing in a specific ollection in a digital repository.
-
-The module retrieves it, incorporates metadata (tags describing the object), sends it and publishes it 
-
-as a new DSpace resource. To do this it is necessary to have a user, a password and a DSpace 
-
-repository URL. The repository must have the SWORD communication protocol enabled, which 
-
-will send the data from Moodle. If on line text is used, the plugin will create an HTML with its 
-
-contents. It retrieves data from version 2.2.
-
-The teacher can add this plugin as an activity in a Moodle course. 
-
+This plugin allows teachers to export students' tasks and publish them as new resources in a DSpace digital repository.
+The teacher can choose a task created in their course and select tasks delivered by students for publishing in a specific ollection in a digital repository.
+The module retrieves it, incorporates metadata (tags describing the object), sends it and publishes it as a new DSpace resource. To do this it is necessary to have a user, a password and a DSpace repository URL. The repository must have the SWORD communication protocol enabled, which will send the data from Moodle. If on line text is used, the plugin will create an HTML with its contents. It retrieves data from version 2.2.
+The teacher can add this plugin as an activity in a Moodle course.  
 
 Interfaces
 --------------------------------------
