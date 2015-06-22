@@ -16,8 +16,7 @@ Interfaces
 If a task is selected, it displays (very much like the Task activity) all the delivered tasks. The teacher can choose more than one and send it to the previously configured repository. The task's sending 
 status is also displayed.
 
-* Creation/Edition interface
-When a DSpace Assignments Publisher activity is created in a course, a user and a password must be provided together with the address of the repository, and a collection must be chosen for publishing. Some default metadata can also be defined. 
+* Creation/Edition interface. When a DSpace Assignments Publisher activity is created in a course, a user and a password must be provided together with the address of the repository, and a collection must be chosen for publishing. Some default metadata can also be defined. 
 
 There are two ways to add a collection: automatic or manual. To do this automatically, the user must enter the repository URL and click search. This will show a list with all the collections in the repository, out of which the user must choose one. To do it manyally, the user must indicate the collection URL and handle. For example http://repositorio.info.unlp.edu.ar/handle/123456789/244
 
